@@ -1,7 +1,7 @@
 {
   "not": "KDV dahil pompa fiyatları (₺/L). İstanbul il fiyatı Avrupa yakası. ilceler yalnızca il fiyatından farklı olan ilçeleri içerir. turkiyeGeneli = 81 ilin medyanı, sadece il bulunamazsa kullanılır. Bu dosya guncelle.py ile üretilir.",
   "guncellenme": "2026-12-08 07:19",
-  "sonKontrol": "2026-12-08 07:19 (fiyatlar güncellendi)",
+  "sonKontrol": "2026-12-09 08:40 (fiyat değişmedi)",
   "turkiyeGeneli": { "benzin": 74.60, "motorin": 87.80, "lpg": 46.81 },
   "iller": {
     "Adana": { "benzin": 74.60, "motorin": 87.80, "lpg": 46.91 },
